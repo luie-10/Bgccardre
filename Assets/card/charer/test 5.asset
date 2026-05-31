@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbb7d8859e55924438fba6620b99714a, type: 3}
+  m_Name: test 5
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  CardName: "\uC6B0\uBB34"
+  level: 0
+  hp: 180
+  skill:
+  - {fileID: 11400000, guid: b8f5173e25746e746a333af3e0b7c979, type: 2}
+  - {fileID: 11400000, guid: 517b1e9e7e39c774ba4017330f3a796b, type: 2}
+  - {fileID: 11400000, guid: e7998d6a1d29c0e4f8a91c9ab67f95f6, type: 2}
+  eff: 2
+  cardPassive: "\uC778\uAC04\uC774 \uB418\uACE0\uD30C"
+  description: 
